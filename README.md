@@ -8,6 +8,6 @@ Rastreador en tiempo real de huevos **Divinos**, **Eternales**, **Secretos** y *
 
 ## Seguridad y enlaces
 
-- 🛡️ [Escaneo limpio en VirusTotal (v1.0)](https://www.virustotal.com/gui/file/732430a6115268d4a9ef1561a8cc44e509eb6da8979ccc7842f7bc8d97ad7049/detection)
+- 🛡️ [Escaneo limpio en VirusTotal (v1.0)](https://www.virustotal.com/gui/file/0a773610c1a2946bca3d123c7c47ce2c7829e7891a71874948e89b524ce440c0/detection)
 - 💬 [Servidor de Discord (soporte y sugerencias)](https://discord.gg/yPU7u7g72F)
 - ▶️ [Canal de YouTube](https://www.youtube.com/@Oscarin_el_pro)
